@@ -1,0 +1,56 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+*.log
+*.sqlite3
+*.db
+
+# ---- Virtual environment ----
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# ---- IDE & Editor files ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Data / Model files ----
+*.h5
+*.pkl
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.onnx
+*.tar
+*.gz
+*.zip
+
+# ---- Build / Cache ----
+build/
+dist/
+.eggs/
+*.egg-info/
+*.manifest
+*.spec
+
+# ---- Other ----
+*.bak
+*.tmp
